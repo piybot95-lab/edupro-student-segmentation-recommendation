@@ -1,0 +1,10 @@
+segment_id,method,mean,count,segment
+0,Global popularity,0.06726057906458797,449,Power Learners
+0,Hybrid (default weights),0.06547884187082406,449,Power Learners
+0,Random (expected),0.06605458362409046,449,Power Learners
+1,Global popularity,0.02112676056338028,142,Premium Starters
+1,Hybrid (default weights),0.014084507042253521,142,Premium Starters
+1,Random (expected),0.019242486407158896,142,Premium Starters
+2,Global popularity,0.019305019305019305,259,Free-Tier Browsers
+2,Hybrid (default weights),0.0277992277992278,259,Free-Tier Browsers
+2,Random (expected),0.020942110767016398,259,Free-Tier Browsers

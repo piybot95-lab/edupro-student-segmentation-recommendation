@@ -1,0 +1,25 @@
+{
+  "avg_rating_top5_hybrid": 4.15746588235294,
+  "avg_rating_top5_random": 3.094723317106982,
+  "avg_rating_of_actual_later_enrolments": 3.098160162189559,
+  "rating_lift_vs_random_stars": 1.0627425652459581,
+  "rating_lift_vs_random_pct": 34.34047106477467,
+  "precision_lift_vs_popularity_pct": 1.0471204188481797,
+  "precision_lift_vs_random_pct": 2.076036699411876,
+  "single_course_learners": 1620,
+  "single_course_learner_share_pct": 54.0,
+  "scenario_second_enrolment_conversion": {
+    "0.05": {
+      "extra_enrolments": 81.0,
+      "uplift_pct": 0.8099999999999999
+    },
+    "0.1": {
+      "extra_enrolments": 162.0,
+      "uplift_pct": 1.6199999999999999
+    },
+    "0.2": {
+      "extra_enrolments": 324.0,
+      "uplift_pct": 3.2399999999999998
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "learners": 3000,
+  "courses": 60,
+  "enrolments": 10000,
+  "missing_values": 0,
+  "duplicate_transaction_ids": 0,
+  "duplicate_learner_course_pairs": 0,
+  "orphan_learner_ids": 0,
+  "orphan_course_ids": 0,
+  "learners_without_enrolments": 0,
+  "amount_differs_from_course_price": 0,
+  "free_courses_with_payment": 0,
+  "paid_courses_with_zero_amount": 0,
+  "negative_amounts": 0,
+  "date_range": [
+    "2025-01-01",
+    "2025-12-30"
+  ],
+  "age_range": [
+    15,
+    35
+  ],
+  "learners_under_18": 433,
+  "course_titles_conflicting_with_level": [
+    "Advanced Python",
+    "React for Beginners"
+  ],
+  "duplicate_course_titles": [
+    "Deep Learning",
+    "Natural Language Processing"
+  ],
+  "paid_courses_priced_under_1": [
+    "Deep Learning"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "learners": 3000,
+  "courses": 60,
+  "enrolments": 10000,
+  "revenue": 911323.47,
+  "free_enrolment_share": 0.6403,
+  "single_course_learners": 1620,
+  "learners_9plus": 454,
+  "median_courses": 1.0,
+  "mean_courses": 3.3333333333333335,
+  "avg_rating_enrolled": 3.123277,
+  "avg_revenue_per_learner": 303.77449
+}

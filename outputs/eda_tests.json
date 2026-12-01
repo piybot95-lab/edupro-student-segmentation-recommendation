@@ -1,0 +1,29 @@
+{
+  "gender_vs_first_category_p": 0.1673232245185328,
+  "age_band_vs_first_category_p": 0.113399311023397,
+  "gender_vs_first_level_p": 0.6659113201047682,
+  "age_vs_total_courses_spearman": -0.007507594954435596,
+  "gender_vs_total_courses_p": 0.26528486831333253,
+  "level_transition_p": 0.1461054917940209,
+  "same_category_consecutive_observed": 0.06585714285714285,
+  "same_category_consecutive_expected_random_no_repeat": 0.06861428571428571,
+  "month_vs_category_p": 0.9253015962608159,
+  "heavy_paid_share_sd_observed": 0.1176319355775158,
+  "heavy_paid_share_sd_expected_if_random": 0.1321536054062611,
+  "heavy_advanced_share_sd_observed": 0.11615043254878937,
+  "heavy_advanced_share_sd_expected_if_random": 0.13007689187822363,
+  "course_enrolments_min_max": [
+    140,
+    196
+  ],
+  "course_enrolments_cv": 0.07514054627772715,
+  "rating_by_level": {
+    "Advanced": 2.814,
+    "Beginner": 3.189,
+    "Intermediate": 3.323
+  },
+  "rating_by_type": {
+    "Free": 3.188,
+    "Paid": 2.942
+  }
+}

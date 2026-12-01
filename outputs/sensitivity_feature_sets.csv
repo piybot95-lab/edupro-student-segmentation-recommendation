@@ -1,0 +1,6 @@
+feature_set,n_features,silhouette,ari_vs_chosen
+Chosen: engagement + behaviour + preference,8,0.37721166993999,1.0
+Chosen + age + gender,10,0.2812852068024485,0.9920801106830216
+Chosen + preferred level (one-hot),11,0.31562774257539344,0.276236515236569
+Chosen + preferred category (one-hot),20,0.14912474859762817,0.8730289531729085
+Engagement features only,4,0.7582185228769317,0.3452832912882999

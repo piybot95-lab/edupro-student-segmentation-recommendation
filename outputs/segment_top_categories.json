@@ -1,0 +1,17 @@
+{
+  "Power Learners": {
+    "Data Science": 0.113,
+    "Finance": 0.111,
+    "Project Management": 0.099
+  },
+  "Premium Starters": {
+    "Project Management": 0.151,
+    "Artificial Intelligence": 0.149,
+    "Business": 0.145
+  },
+  "Free-Tier Browsers": {
+    "Cybersecurity": 0.109,
+    "Design": 0.108,
+    "Marketing": 0.106
+  }
+}

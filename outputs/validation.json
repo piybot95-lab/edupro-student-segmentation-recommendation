@@ -1,0 +1,40 @@
+{
+  "k": 3,
+  "silhouette_kmeans": 0.37721166993999,
+  "silhouette_ward": 0.36649156509600184,
+  "ari_kmeans_vs_ward": 0.7489467105886982,
+  "davies_bouldin": 1.1273456675142597,
+  "calinski_harabasz": 1820.6701957948371,
+  "stability_ari": 0.9953491297027226,
+  "pca_explained_variance": [
+    0.41307523581280303,
+    0.22743833560358936
+  ],
+  "segments": {
+    "Power Learners": {
+      "silhouette": 0.57029990331252,
+      "intra_cluster_similarity": 0.8567523351250906,
+      "inter_cluster_similarity": -0.2981635826033905,
+      "similarity_to_own_centroid": 0.9255736113117082
+    },
+    "Premium Starters": {
+      "silhouette": 0.2438334438926179,
+      "intra_cluster_similarity": 0.469895376595807,
+      "inter_cluster_similarity": -0.22027469538123895,
+      "similarity_to_own_centroid": 0.6847350047534586
+    },
+    "Free-Tier Browsers": {
+      "silhouette": 0.3936669838762972,
+      "intra_cluster_similarity": 0.3523578544420297,
+      "inter_cluster_similarity": -0.2658266748791612,
+      "similarity_to_own_centroid": 0.5932074443125364
+    }
+  },
+  "independence_tests": {
+    "age_anova_p": 0.310990157469058,
+    "gender_chi2_p": 0.9857548423376931,
+    "preferred_category_chi2_p": 1.4006193210796243e-68,
+    "preferred_level_chi2_p": 2.9714928109892278e-05,
+    "age_band_chi2_p": 0.8157489101303947
+  }
+}
